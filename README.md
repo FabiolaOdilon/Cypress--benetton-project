@@ -19,7 +19,6 @@ O fluxo de testes inclui:
 - **Node.js / npm**: Gerenciamento de dependências e execução dos testes.  
 - **VSCode**: Editor de código para desenvolvimento e execução dos testes.
 
-> Cypress permite criar testes claros e confiáveis, capturar erros do site e automatizar o fluxo de usuário como um QA faria manualmente.
 
 ---
 
@@ -33,4 +32,5 @@ package.json
 README.md
 
 ﻿# Cypress--benetton-project
+
 
